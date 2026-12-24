@@ -1,6 +1,6 @@
 cask "pika" do
-  version "0.9.0"
-  sha256 "4e1780f066916a0372525057ba287fd19ef9e82ec987fa247dab2d5ffcb8c741"
+  version "0.9.1"
+  sha256 "44b9fe706ce9e1ebecd15245e09ffa821ce614997573e33842616d84be0b611d"
 
   url "https://github.com/minhuw/pika/releases/download/v#{version}/pika-#{version}-arm64.dmg"
   name "Pika"
